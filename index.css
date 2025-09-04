@@ -1,0 +1,108 @@
+body {
+  font-family: "Josefin Sans", sans-serif;
+  background: #252545;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 24px 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.16);
+}
+
+h2 {
+  text-align: center;
+  color: #252545;
+  margin-bottom: 18px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+form input[type="text"] {
+  flex: 2;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+form input[type="datetime-local"] {
+  flex: 2;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+form button {
+  flex: 1;
+  padding: 8px;
+  background: #252545;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 18px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3f3fa;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  padding: 8px 12px;
+  transition: background 0.2s;
+}
+
+.task-item.completed {
+  background: #d2ffd2;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.task-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.editing input[type="text"],
+.editing input[type="datetime-local"] {
+  margin-right: 8px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 12px;
+    max-width: 100%;
+    padding: 16px 6px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  form input,
+  form button {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
